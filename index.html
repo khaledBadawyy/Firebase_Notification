@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FCM Notifications</title>
+    <style>
+        body {
+            font-family: 'Courier New', monospace;
+            padding: 20px;
+            background: #f5f5f5;
+        }
+
+        .paths {
+            background: white;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+        }
+
+        .path-item {
+            padding: 8px 0;
+            border-bottom: 1px solid #eee;
+            color: #333;
+        }
+
+        .path-item:last-child {
+            border-bottom: none;
+        }
+
+        .label {
+            font-weight: bold;
+            color: #666;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="paths">
+        <div class="path-item">
+            <span class="label">Service Worker:</span> /firebase-messaging-sw.js
+        </div>
+        <div class="path-item">
+            <span class="label">Backend Config:</span> /backend-config.js
+        </div>
+        <div class="path-item">
+            <span class="label">Firebase Config:</span> /firebase-config.js
+        </div>
+
+    </div>
+
+    <script src="backend-config.js"></script>
+    <script type="module" src="firebase-config.js"></script>
+
+
+</body>
+
+</html>
